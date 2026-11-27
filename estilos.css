@@ -1,0 +1,44 @@
+
+/* Estilo para los íconos de herramientas en Habilidades */
+.skill-icon {
+  font-size: 2rem;
+  color: #333333;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.skill-badge:hover .skill-icon {
+  transform: translateY(-3px);
+  color: #000000;
+}
+
+/* Desplazamiento suave al volver arriba */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Contenedor uniforme para gráficas dentro de cada proyecto */
+.project-img-box {
+  background-color: #d9d9d9;
+  border-radius: 1rem;
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  overflow: hidden;
+}
+
+.project-img-box img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+/* Ajuste para que las gráficas se vean completas dentro de las tarjetas */
+.card-preview-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 0.5rem;
+}
