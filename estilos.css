@@ -42,3 +42,13 @@ html {
   background-color: #ffffff;
   padding: 0.5rem;
 }
+
+/* Efecto interactivo al pasar el cursor sobre las tarjetas de proyecto */
+.project-card-link {
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.project-card-link:hover {
+  transform: translateY(-4px);
+  filter: brightness(0.97);
+}
